@@ -1,0 +1,17 @@
+{
+  "rows_in": 204000,
+  "duplicates_removed": 4000,
+  "rejected_rows": 8371,
+  "reject_reasons": {
+    "bad_date": 3000,
+    "bad_amount": 2489,
+    "negative_amount": 1200,
+    "missing_qty": 1800
+  },
+  "rows_loaded": 191629,
+  "db_orders_clean": 191629,
+  "db_orders_rejects": 8371,
+  "reconciled": true,
+  "distinct_countries_after": "Germany, Pakistan, United Kingdom, United States",
+  "seconds_total": 1.7
+}

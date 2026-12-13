@@ -1,0 +1,37 @@
+{
+ "orders": 191629,
+ "revenue": 15307903.97,
+ "aov": 79.88,
+ "best_month": "2025-03",
+ "best_month_rev": 1317849.38,
+ "worst_month": "2025-02",
+ "worst_month_rev": 1198769.73,
+ "customers": 40000,
+ "top10pct_customers_share": 16.6,
+ "by_country": [
+  {
+   "country": "United States",
+   "revenue": 4599369.36,
+   "orders": 57338,
+   "aov": 80.22
+  },
+  {
+   "country": "Pakistan",
+   "revenue": 4586284.01,
+   "orders": 57368,
+   "aov": 79.94
+  },
+  {
+   "country": "United Kingdom",
+   "revenue": 3079371.36,
+   "orders": 38689,
+   "aov": 79.59
+  },
+  {
+   "country": "Germany",
+   "revenue": 3042879.24,
+   "orders": 38234,
+   "aov": 79.59
+  }
+ ]
+}
